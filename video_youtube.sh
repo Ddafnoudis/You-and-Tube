@@ -1,5 +1,8 @@
 #!/bin/bash
 
+# Update the package
+pip install yt-dlp --upgrade 
+
 # Define the target directory
 TARGET_DIR="./video_dir"
 

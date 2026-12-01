@@ -2,8 +2,14 @@
 
 ## Introduction
 
-This repository contains scripts for different tasks and softwares.
+This repository contains scripts for downloading a .mp3 (music) and a .mp4 (video) from Youtube.
 
+
+## Configure dependencies and environment
+
+`bash
+conda env create -f environment.yml
+`
 ## Contents
 
 - The `audio_youtube.sh` script: Download in mp3 format-> Linux Software

@@ -7,7 +7,8 @@ This repository contains scripts for downloading a .mp3 (music) and a .mp4 (vide
 
 ## Configure dependencies and environment
 
-`bash
+Execute the command below in the bash terminal
+`
 conda env create -f environment.yml
 `
 ## Contents

@@ -1,16 +1,8 @@
-# Name of the environment
 name: yt-tools
-# Channels Conda will search
 channels:
-  # Community channel that provides FFmpeg
   - conda-forge
-# Packages to install
 dependencies:
-  # Install FFmpeg using Conda
   - ffmpeg=4.4.2
-  # Install pip into this environment
   - pip
-  # Install yt-dlp using pip
   - pip:
-      # Pin yt-dlp to the requested version
       - yt-dlp==2024.7.25
